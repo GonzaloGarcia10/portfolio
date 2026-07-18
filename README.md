@@ -1,28 +1,58 @@
-# Portfolio — Gonzalo García
+# Portfolio - Gonzalo García Vega
 
-Pequeño portfolio estático generado a partir del CV proporcionado.
+Portfolio profesional construido con React + Vite.
 
-Archivos clave:
-- `index.html` — página principal
-- `styles.css` — estilos
-- `script.js` — pequeñas mejoras de UX
-- `assets/img/photo.jpg` — coloca aquí tu foto (sustituir imagen de ejemplo)
+## Estructura
 
-Cómo previsualizar:
-- Opción 1: Abrir `index.html` directamente en el navegador.
-- Opción 2 (recomendado si quieres evitar problemas CORS): usar un servidor local. Si tienes Python instalado, desde PowerShell en la carpeta del proyecto ejecuta:
-
-```powershell
-python -m http.server 8000
+```
+├── index.html                 # Punto de entrada mínimo de Vite
+├── src/
+│   ├── main.jsx               # Montaje de React en #root
+│   ├── App.jsx                # Componente raíz con todos los sections
+│   ├── App.css                # Estilos del portfolio
+│   ├── index.css              # Reset base
+│   ├── translations.js        # Traducciones ES/EN
+│   ├── context/
+│   │   └── LanguageContext.jsx # Context para i18n
+│   └── components/
+│       ├── Header.jsx         # Navbar + lang toggle + menú mobile
+│       ├── Hero.jsx           # Sección principal
+│       ├── About.jsx          # Sobre mí + highlights
+│       ├── Skills.jsx         # Habilidades (frontend/backend/devops)
+│       ├── Projects.jsx       # Proyectos con links a GitHub
+│       ├── Experience.jsx     # Timeline + formación académica
+│       ├── Contact.jsx        # Métodos de contacto + CV download
+│       ├── Footer.jsx         # Footer
+│       └── NoiseOverlay.jsx   # Efecto visual
+├── assets/
+│   ├── img/
+│   │   ├── foto.png           # Foto de perfil
+│   │   └── Gonzalo-Garcia-CV.pdf
+│   └── ...
+├── vite.config.js
+└── package.json
 ```
 
-y abre `http://localhost:8000` en tu navegador.
+## Tecnologías
 
-Siguientes pasos recomendados:
-- Reemplazar `assets/img/photo.jpg` por tu foto (tú me la puedes subir o arrastrar a la carpeta `assets/img`).
-- Si quieres, puedo añadir:
-  - Sección de proyectos con capturas y enlaces.
-  - Botón para descargar el CV en PDF (sube el PDF y lo enlazo).
-  - Versión en inglés u otras mejoras visuales.
+- React 19
+- Vite
+- CSS vanilla (sin frameworks)
 
-Si quieres que haga algún ajuste de diseño (colores, tipografía, layout móvil), dime qué estilo prefieres y lo adapto.
+## Instalación
+
+```bash
+npm install
+```
+
+## Desarrollo
+
+```bash
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
