@@ -66,3 +66,13 @@ npm run deploy
 ```
 
 Esto construye el sitio (Vite usa `base: '/portfolio/'` en `vite.config.js`) y hace push de `dist/` a la rama `gh-pages`. GitHub Pages lo publica automáticamente unos minutos después de cada push.
+
+## Despliegue (Netlify)
+
+El sitio también se publica en <https://gonzalo-portfolio.netlify.app>.
+
+```bash
+npm run deploy:netlify
+```
+
+Esto construye una variante del sitio en `dist-netlify/` (con `base: '/'`, porque en Netlify el sitio vive en la raíz) y la publica en producción con la CLI de Netlify (requiere `npx netlify login` una vez).

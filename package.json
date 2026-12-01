@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "deploy": "node scripts/deploy.mjs",
+    "build:netlify": "vite build --base=/ --outDir dist-netlify",
+    "deploy:netlify": "npm run build:netlify && npx -y netlify deploy --prod --dir dist-netlify",
     "lint": "eslint .",
     "preview": "vite preview"
   },
