@@ -1,5 +1,7 @@
 import { useLanguage } from '../context/LanguageContext';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export default function Hero() {
   const { t } = useLanguage();
 
@@ -31,7 +33,7 @@ export default function Hero() {
           <div className="hero-visual">
             <div className="hero-photo-wrapper">
               <div className="photo-frame">
-                <img src="/assets/img/foto.png" alt="Gonzalo García Vega" className="profile-photo" onError={(e) => { e.target.style.display = 'none'; e.target.nextElementSibling.style.display = 'flex'; }} />
+                <img src={`${BASE_URL}assets/img/foto.png`} alt="Gonzalo García Vega" className="profile-photo" onError={(e) => { e.target.style.display = 'none'; e.target.nextElementSibling.style.display = 'flex'; }} />
                 <div className="photo-placeholder" style={{ display: 'none' }}>
                   <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>

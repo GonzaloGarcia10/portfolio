@@ -1,5 +1,7 @@
 import { useLanguage } from '../context/LanguageContext';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export default function Contact() {
   const { t } = useLanguage();
 
@@ -63,7 +65,7 @@ export default function Contact() {
               </a>
             </div>
 
-            <a href="/assets/img/Gonzalo-Garcia-CV.pdf" download="CV-Gonzalo-Garcia.pdf" className="btn btn-primary btn-lg">
+            <a href={`${BASE_URL}assets/img/Gonzalo-Garcia-CV.pdf`} download="CV-Gonzalo-Garcia.pdf" className="btn btn-primary btn-lg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
@@ -77,7 +79,7 @@ export default function Contact() {
             <div className="contact-card">
               <div className="contact-card-header">
                 <div className="contact-card-avatar">
-                  <img src="/assets/img/foto.png" alt="Gonzalo García" onError={(e) => { e.target.style.display = 'none'; }} />
+                  <img src={`${BASE_URL}assets/img/foto.png`} alt="Gonzalo García" onError={(e) => { e.target.style.display = 'none'; }} />
                   <div className="avatar-placeholder">GG</div>
                 </div>
                 <div className="contact-card-info">
