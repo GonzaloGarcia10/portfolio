@@ -56,3 +56,13 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Despliegue (GitHub Pages)
+
+El sitio se publica en <https://gonzalgarci10.github.io/portfolio/> desde la rama `gh-pages`.
+
+```bash
+npm run deploy
+```
+
+Esto construye el sitio (Vite usa `base: '/portfolio/'` en `vite.config.js`) y hace push de `dist/` a la rama `gh-pages`. GitHub Pages lo publica automáticamente unos minutos después de cada push.
